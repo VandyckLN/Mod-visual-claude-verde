@@ -1,0 +1,5 @@
+{
+  "name": "mod-visual-claude-verde",
+  "owner": { "name": "VandyckLN" },
+  "plugins": [{ "name": "hacker-verde", "source": "./" }]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "hacker-verde",
+  "version": "0.1.0",
+  "description": "Temas hacker verde em fundo escuro, com 4 variações trocáveis por /hacker ou pelas setas",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
